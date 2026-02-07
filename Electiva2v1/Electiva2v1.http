@@ -1,0 +1,6 @@
+@Electiva2v1_HostAddress = http://localhost:5220
+
+GET {{Electiva2v1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
